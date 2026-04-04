@@ -2,7 +2,9 @@
 
 import { useEffect, useRef, useCallback } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import type { Category } from '@/types'
+import { projects } from '@/data/projects'
 
 interface HorizontalScrollProps {
   categories: Category[]
@@ -80,10 +82,14 @@ export default function HorizontalScroll({ categories }: HorizontalScrollProps) 
               ref={trackRef}
               className="flex gap-4 md:gap-7 px-8 pb-6 md:px-14 shrink-0 will-change-transform items-stretch"
             >
-              {categories.map((c, i) => (
-                <div
+              {categories.map((c, i) => {
+                const firstProject = projects.find((p) => p.category === c.name)
+                const href = firstProject ? `/proyectos/${firstProject.slug}` : '#'
+                return (
+                <Link
                   key={i}
-                  className="flex-none w-[300px] md:w-[400px] relative overflow-hidden cursor-pointer group"
+                  href={href}
+                  className="flex-none w-[300px] md:w-[400px] relative overflow-hidden cursor-pointer group no-underline"
                 >
                   <Image
                     src={c.image}
@@ -107,8 +113,9 @@ export default function HorizontalScroll({ categories }: HorizontalScrollProps) 
                       Ver proyectos
                     </span>
                   </div>
-                </div>
-              ))}
+                </Link>
+                )
+              })}
             </div>
           </div>
         </div>
