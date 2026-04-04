@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import RevealOnScroll from './RevealOnScroll'
 
-const ABOUT_IMAGE = 'https://images.adsttc.com/media/images/69c6/777f/88b5/3c00/0134/1f40/large_jpg/_08A4642-Pano-Edit_copyright_manuel_sa.jpg?1774614427'
+const ABOUT_IMAGE = 'https://images.adsttc.com/media/images/5a0c/2e5e/b22e/3847/6300/051b/large_jpg/image033_m.jpg?1510747712'
 
 export default function About() {
   return (
