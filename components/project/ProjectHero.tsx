@@ -17,6 +17,10 @@ export default function ProjectHero({ heroImage, name, logoImage }: ProjectHeroP
     const section = sectionRef.current
     if (!section) return
 
+    // Disable parallax on mobile/touch devices — causes jank with mobile scroll behavior
+    const isMobile = window.matchMedia('(max-width: 768px)').matches
+    if (isMobile) return
+
     const onScroll = () => {
       const scrollY = window.scrollY
       const img = section.querySelector<HTMLImageElement>('[data-hero-img]')

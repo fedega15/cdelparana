@@ -15,6 +15,9 @@ export default function ParallaxSection({ images, bgColor = '#ffffff' }: Paralla
     const container = containerRef.current
     if (!container) return
 
+    const isMobile = window.matchMedia('(max-width: 768px)').matches
+    if (isMobile) return
+
     const onScroll = () => {
       const imgs = container.querySelectorAll<HTMLDivElement>('[data-parallax]')
       imgs.forEach((el) => {
