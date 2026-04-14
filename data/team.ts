@@ -1,10 +1,10 @@
 import type { TeamMember } from '@/types'
 
 export const team: TeamMember[] = [
-  { name: 'Martín Urlo', role: 'Arquitecto · Fundador' },
-  { name: 'Catalina Vega', role: 'Arquitecta' },
-  { name: 'Tomás Heredia', role: 'Arquitecto' },
-  { name: 'Lucía Montalvo', role: 'Diseño Interior' },
-  { name: 'Andrés Rivas', role: 'Director de Obra' },
-  { name: 'Valentina Sosa', role: 'Administración' },
+  { name: 'Dr. Schuegers', role: 'Médico · Asesor' },
+  { name: 'Equipo de Cultivo', role: 'Cultivo Responsable' },
+  { name: 'Equipo de Elaboración', role: 'Fitopreparados' },
+  { name: 'Equipo Legal', role: 'Asesoría Jurídica' },
+  { name: 'Equipo de Difusión', role: 'Comunicación · Charlas' },
+  { name: 'Administración', role: 'Gestión · Socios' },
 ]

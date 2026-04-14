@@ -59,18 +59,18 @@ export default function HorizontalScroll({ categories }: HorizontalScrollProps) 
   }, [calcMaxX])
 
   return (
-    <section id="proyectos">
+    <section id="productos">
       <div ref={outerRef} className="h-[380vh] relative bg-bg">
         <div className="sticky top-0 h-screen flex flex-col">
           <div className="shrink-0 flex items-end justify-between px-8 pt-12 pb-10 md:px-14 md:pt-[4.5rem]">
             <div>
               <div className="w-9 h-px bg-warm mb-3" />
               <p className="text-[0.65rem] font-normal tracking-[0.28em] uppercase text-warm mb-3.5">
-                Nuestro trabajo
+                Nuestros productos
               </p>
               <h2 className="font-serif text-[clamp(2.2rem,3.5vw,3.8rem)] font-light leading-tight text-text">
-                Cinco disciplinas,<br />
-                <em className="font-serif italic">una sola visión</em>
+                Fitoterapia,<br />
+                <em className="font-serif italic">de la planta a vos</em>
               </h2>
             </div>
             <span className="hidden md:flex text-[0.62rem] tracking-[0.18em] uppercase text-text-muted items-center gap-3 before:content-[''] before:w-[30px] before:h-px before:bg-border before:block">
@@ -110,7 +110,7 @@ export default function HorizontalScroll({ categories }: HorizontalScrollProps) 
                       {c.description}
                     </p>
                     <span className="mt-5 text-[0.68rem] tracking-[0.12em] uppercase text-[rgba(255,255,255,0.75)] flex items-center gap-2 opacity-100 md:opacity-0 transition-opacity duration-350 md:group-hover:opacity-100 after:content-['→'] after:text-sm">
-                      Ver proyectos
+                      Ver productos
                     </span>
                   </div>
                 </Link>

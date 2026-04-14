@@ -1,31 +1,21 @@
-interface UrloLogoProps {
+import Image from 'next/image'
+
+interface LogoProps {
   color?: string
   className?: string
   width?: number
 }
 
-export default function UrloLogo({ color = '#2C2820', className = '', width = 120 }: UrloLogoProps) {
-  const height = Math.round(width * 0.35)
+export default function UrloLogo({ color, className = '', width = 120 }: LogoProps) {
+  const height = Math.round(width * 1)
   return (
-    <svg
-      viewBox="-20 0 410 120"
+    <Image
+      src="/images/logo.jpeg"
+      alt="Cannabis del Paraná"
       width={width}
       height={height}
-      className={className}
-      aria-label="URLO"
-    >
-      <text
-        x="170"
-        y="92"
-        textAnchor="middle"
-        fontFamily="var(--font-cormorant), 'Cormorant Garamond', serif"
-        fontSize="110"
-        fontWeight="300"
-        letterSpacing="18"
-        fill={color}
-      >
-        URLO.
-      </text>
-    </svg>
+      className={`object-cover rounded-full ${className}`}
+      style={color === '#FFFFFF' ? { filter: 'brightness(1.2) contrast(1.1)' } : undefined}
+    />
   )
 }

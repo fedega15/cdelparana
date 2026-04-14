@@ -1,8 +1,6 @@
 import Image from 'next/image'
 import RevealOnScroll from './RevealOnScroll'
 
-const ABOUT_IMAGE = 'https://images.adsttc.com/media/images/5a0c/2e5e/b22e/3847/6300/051b/large_jpg/image033_m.jpg?1510747712'
-
 export default function About() {
   return (
     <section className="py-14 px-8 md:py-28 md:px-14" id="about">
@@ -13,28 +11,28 @@ export default function About() {
           </RevealOnScroll>
           <RevealOnScroll>
             <p className="text-[0.65rem] font-normal tracking-[0.28em] uppercase text-warm mb-3.5">
-              URLO Arquitectura & Diseño
+              Cannabis del Paraná
             </p>
           </RevealOnScroll>
           <RevealOnScroll delay={0.12}>
             <blockquote className="font-serif text-[clamp(1.6rem,2.5vw,2.5rem)] font-light italic leading-snug text-text mb-8">
-              &ldquo;La arquitectura es un diálogo entre el habitar y el paisaje.&rdquo;
+              &ldquo;Salud integral no es una alternativa. Es una evolución.&rdquo;
             </blockquote>
           </RevealOnScroll>
           <RevealOnScroll delay={0.24}>
             <p className="text-sm font-light leading-relaxed text-text-muted mb-5">
-              Somos un estudio multidisciplinar de arquitectos, diseñadores de interiores y directores de obra. Cada proyecto nace de la escucha atenta del lugar, la luz y las personas que lo van a habitar.
+              Somos una asociación civil sin fines de lucro dedicada al abordaje, uso e investigación científica del cannabis medicinal y/o terapéutico y sus derivados. Formamos nuestra asociación civil cuyo objetivo es brindar información, asesoramiento y acompañamiento integral a quienes necesitan el uso medicinal o terapéutico del cannabis.
             </p>
             <p className="text-sm font-light leading-relaxed text-text-muted">
-              Fundado en 2016 por Martín Urlo en Rosario, trabajamos con materialidad honesta, proporciones cuidadas y una búsqueda constante de equilibrio entre lo funcional y lo sensible.
+              Trabajamos siempre respetando el medio ambiente y cumpliendo con las normativas vigentes. Con el tiempo, ampliamos nuestra línea de fitopreparados con profesionales en las áreas de medicina, derecho, cultivo y acompañamiento terapéutico.
             </p>
           </RevealOnScroll>
         </div>
         <RevealOnScroll delay={0.12} className="relative order-first md:order-last">
           <div className="relative h-[400px] md:h-[560px]">
             <Image
-              src={ABOUT_IMAGE}
-              alt="URLO Estudio"
+              src="/images/que-hacemos.jpg"
+              alt="Cannabis del Paraná - Sobre nosotros"
               fill
               className="object-cover"
               loading="lazy"
@@ -42,9 +40,9 @@ export default function About() {
             />
           </div>
           <div className="absolute -bottom-6 left-8 bg-white border border-border py-4 px-6">
-            <strong className="block font-serif text-lg font-normal text-text mb-0.5">Martín Urlo</strong>
+            <strong className="block font-serif text-lg font-normal text-text mb-0.5">Cannabis del Paraná</strong>
             <span className="text-[0.7rem] font-light tracking-[0.06em] text-text-muted">
-              Arquitecto · Fundador · urloarquitectura.com
+              Asociación Civil · Rosario, Santa Fe
             </span>
           </div>
         </RevealOnScroll>

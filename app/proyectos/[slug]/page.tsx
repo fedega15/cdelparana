@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const project = projectDetails.find((p) => p.slug === slug)
   if (!project) return {}
   return {
-    title: `${project.name} — URLO`,
-    description: `Proyecto ${project.name} · ${project.category}`,
+    title: `${project.name} — Cannabis del Paraná`,
+    description: `${project.name} · ${project.category} · Cannabis del Paraná`,
   }
 }
 

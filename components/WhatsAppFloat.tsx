@@ -1,5 +1,5 @@
 const WA_URL =
-  'https://api.whatsapp.com/send/?phone=543416120078&text=Hola%2C+quisiera+consultar+sobre+un+proyecto&type=phone_number&app_absent=0'
+  'https://api.whatsapp.com/send/?phone=543412631212&text=Hola%2C+quisiera+consultar+sobre+los+productos&type=phone_number&app_absent=0'
 
 export default function WhatsAppFloat() {
   return (

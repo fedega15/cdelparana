@@ -3,7 +3,7 @@
 import { useRef, type FormEvent } from 'react'
 
 const WA_URL =
-  'https://api.whatsapp.com/send/?phone=543416120078&text=Hola%2C+quisiera+consultar+sobre+un+proyecto&type=phone_number&app_absent=0'
+  'https://api.whatsapp.com/send/?phone=543412631212&text=Hola%2C+quisiera+consultar+sobre+los+productos&type=phone_number&app_absent=0'
 
 export default function Contact() {
   const btnRef = useRef<HTMLButtonElement>(null)
@@ -34,13 +34,13 @@ export default function Contact() {
         <div>
           <div className="w-9 h-px bg-[rgba(255,255,255,0.3)] mb-5" />
           <p className="text-[0.65rem] font-normal tracking-[0.28em] uppercase text-[rgba(255,255,255,0.45)] mb-3.5">
-            Hablemos
+            Contacto
           </p>
           <h2 className="font-serif text-[clamp(2.5rem,3.5vw,4.5rem)] font-light leading-tight text-white mb-7">
-            ¿Tenés un proyecto en mente?
+            ¿Necesitás asesoramiento?
           </h2>
           <p className="text-sm font-light leading-relaxed text-[rgba(255,255,255,0.65)] mb-10 max-w-[400px]">
-            Nos encanta escuchar nuevas ideas. Contanos sobre tu proyecto y encontremos la mejor solución de diseño.
+            Estamos para acompañarte. Consultanos sobre nuestros fitopreparados, inscripción al REPROCANN o cualquier duda sobre fitoterapia con cannabis.
           </p>
           <a
             href={WA_URL}
@@ -55,15 +55,15 @@ export default function Contact() {
             Escribinos por WhatsApp
           </a>
           <div className="mt-10 pt-10 border-t border-[rgba(255,255,255,0.12)]">
-            <p className="text-[0.65rem] tracking-[0.2em] uppercase text-[rgba(255,255,255,0.4)] mb-2">Email directo</p>
-            <a href="mailto:estudio@urloarquitectura.com" className="text-[rgba(255,255,255,0.75)] no-underline text-sm font-light transition-colors duration-300 hover:text-white">
-              estudio@urloarquitectura.com
+            <p className="text-[0.65rem] tracking-[0.2em] uppercase text-[rgba(255,255,255,0.4)] mb-2">Teléfono</p>
+            <a href="https://api.whatsapp.com/send/?phone=543412631212" className="text-[rgba(255,255,255,0.75)] no-underline text-sm font-light transition-colors duration-300 hover:text-white">
+              341 2631212
             </a>
           </div>
           <div className="mt-10 pt-10 border-t border-[rgba(255,255,255,0.12)]">
             <p className="text-[0.65rem] tracking-[0.2em] uppercase text-[rgba(255,255,255,0.4)] mb-2">Instagram</p>
-            <a href="https://instagram.com/urlo.arquitectura" target="_blank" rel="noopener noreferrer" className="text-[rgba(255,255,255,0.75)] no-underline text-sm font-light transition-colors duration-300 hover:text-white">
-              @urlo.arquitectura
+            <a href="https://instagram.com/cdelparana.ong" target="_blank" rel="noopener noreferrer" className="text-[rgba(255,255,255,0.75)] no-underline text-sm font-light transition-colors duration-300 hover:text-white">
+              @cdelparana.ong
             </a>
           </div>
         </div>
@@ -83,19 +83,21 @@ export default function Contact() {
             <input type="email" placeholder="tu@email.com" required className={inputClasses} />
           </div>
           <div className="flex flex-col gap-1.5">
-            <label className="text-[0.62rem] tracking-[0.2em] uppercase text-[rgba(255,255,255,0.45)]">Servicio de interés</label>
+            <label className="text-[0.62rem] tracking-[0.2em] uppercase text-[rgba(255,255,255,0.45)]">Consulta sobre</label>
             <select className={inputClasses}>
               <option value="">Seleccioná una opción</option>
-              <option>Proyecto de Arquitectura</option>
-              <option>Dirección de Obra</option>
-              <option>Diseño de Interiores</option>
-              <option>Consultoría y Reformas</option>
+              <option>Aceite de cannabis</option>
+              <option>Tintura madre</option>
+              <option>Crema / Bálsamo</option>
+              <option>Shampoo de cannabis</option>
+              <option>Inscripción REPROCANN</option>
+              <option>Charlas y capacitaciones</option>
               <option>Consulta general</option>
             </select>
           </div>
           <div className="flex flex-col gap-1.5">
             <label className="text-[0.62rem] tracking-[0.2em] uppercase text-[rgba(255,255,255,0.45)]">Mensaje</label>
-            <textarea placeholder="Contanos sobre tu proyecto..." className={`${inputClasses} resize-y min-h-[110px]`} />
+            <textarea placeholder="Contanos tu consulta..." className={`${inputClasses} resize-y min-h-[110px]`} />
           </div>
           <button
             ref={btnRef}

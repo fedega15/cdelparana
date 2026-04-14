@@ -6,8 +6,8 @@ import { useScrollAnimations } from '@/hooks/useScrollAnimations'
 import UrloLogo from './UrloLogo'
 
 const links = [
-  { href: '/#about', label: 'Estudio' },
-  { href: '/#proyectos', label: 'Proyectos' },
+  { href: '/#about', label: 'Nosotros' },
+  { href: '/#productos', label: 'Productos' },
   { href: '/#servicios', label: 'Servicios' },
   { href: '/#equipo', label: 'Equipo' },
 ]
@@ -31,8 +31,8 @@ export default function Nav() {
         <a href="/" className="no-underline">
           <UrloLogo
             color={transparent ? '#FFFFFF' : '#2C2820'}
-            width={120}
-            className={`w-[70px] md:w-[120px] h-auto ${transparent ? 'opacity-90' : ''}`}
+            width={60}
+            className={`w-[45px] md:w-[60px] h-auto ${transparent ? 'opacity-90' : ''}`}
           />
         </a>
 

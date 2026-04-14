@@ -14,33 +14,33 @@ export default function Hero() {
     <section className="min-h-screen grid grid-cols-1 md:grid-cols-[52%_48%]" id="inicio">
       <div className="flex flex-col justify-end px-8 pt-28 pb-16 md:px-16 md:pt-36 md:pb-20 md:pr-16">
         <p className="text-[0.68rem] tracking-[0.22em] uppercase text-warm font-light mb-7">
-          Rosario · Argentina · Desde 2016
+          Rosario · Santa Fe · Personería Jurídica N° 1581/24
         </p>
-        <h1 className="font-serif text-[clamp(3.8rem,5.5vw,6.5rem)] font-light leading-[0.95] tracking-tight text-text mb-10">
-          Espacios<br />que <em className="italic text-accent">dialogan</em><br />con la luz
+        <h1 className="font-serif text-[clamp(3.2rem,5.5vw,6rem)] font-light leading-[0.95] tracking-tight text-text mb-10">
+          Fitoterapia<br />con <em className="italic text-accent">cannabis</em><br />medicinal
         </h1>
         <p className="text-sm font-light leading-relaxed text-text-muted max-w-[360px] mb-12">
-          Arquitectura y diseño que priorizan la luz natural, la materialidad honesta y la conexión con el entorno.
+          Asociación civil dedicada a la elaboración de fitopreparados artesanales, el acompañamiento a pacientes y la investigación responsable con la planta.
         </p>
         <div className="flex gap-7 items-center mb-16">
           <a
-            href="#proyectos"
+            href="#productos"
             className="inline-flex items-center text-xs font-normal tracking-[0.12em] uppercase text-white bg-accent no-underline py-4 px-8 rounded-sm transition-all duration-300 hover:bg-accent-dark hover:-translate-y-px"
           >
-            Ver proyectos →
+            Ver productos →
           </a>
           <a
             href="#contacto"
             className="text-xs font-light tracking-[0.08em] text-text no-underline border-b border-border pb-0.5 transition-colors duration-300 hover:border-text"
           >
-            Hablemos
+            Consultanos
           </a>
         </div>
         <div className="flex gap-12 pt-10 border-t border-border">
           {[
-            { num: '38', lbl: 'Proyectos' },
-            { num: '10', lbl: 'Años' },
-            { num: '4', lbl: 'Disciplinas' },
+            { num: '7', lbl: 'Productos' },
+            { num: '745', lbl: 'Socios' },
+            { num: '4', lbl: 'Líneas' },
           ].map((s) => (
             <div key={s.lbl}>
               <div className="font-serif text-[2.8rem] font-light text-text leading-none">{s.num}</div>
@@ -56,8 +56,8 @@ export default function Hero() {
           style={{ transform: `scale(1.05) translateY(${parallaxY}px)` }}
         >
           <Image
-            src="https://images.adsttc.com/media/images/69cc/6b82/88b5/3c00/0134/2371/large_jpg/_MLVISIOARQLL_006_Editada.jpg?1775004635"
-            alt="URLO Arquitectura"
+            src="/images/hero-logo.jpg"
+            alt="Cannabis del Paraná"
             fill
             className="object-cover"
             priority

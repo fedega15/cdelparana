@@ -22,9 +22,9 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: 'URLO — Arquitectura & Diseño',
+  title: 'Cannabis del Paraná — Asociación Civil',
   description:
-    'Estudio de arquitectura y diseño en Rosario, Argentina. Espacios que priorizan la luz natural, la materialidad honesta y la conexión con el entorno.',
+    'Asociación civil dedicada a la fitoterapia con cannabis medicinal en Rosario, Santa Fe. Fitopreparados artesanales, asesoramiento y acompañamiento a pacientes.',
 }
 
 export default function RootLayout({

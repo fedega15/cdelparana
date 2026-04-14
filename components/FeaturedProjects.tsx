@@ -59,12 +59,12 @@ export default function FeaturedProjects({ projects }: FeaturedProjectsProps) {
         </RevealOnScroll>
         <RevealOnScroll>
           <p className="text-[0.65rem] font-normal tracking-[0.28em] uppercase text-warm mb-3.5">
-            Selección de obras
+            Nuestras preparaciones
           </p>
         </RevealOnScroll>
         <RevealOnScroll delay={0.12}>
           <h2 className="font-serif text-[clamp(3.5rem,8vw,9rem)] font-light leading-[0.9] text-text mt-2">
-            Proyectos<br /><em className="italic text-accent">destacados</em>
+            Productos<br /><em className="italic text-accent">destacados</em>
           </h2>
         </RevealOnScroll>
       </div>
@@ -79,7 +79,7 @@ export default function FeaturedProjects({ projects }: FeaturedProjectsProps) {
                   <h3 className="font-serif text-[clamp(2.2rem,4vw,4.5rem)] font-light text-text leading-[0.95] mb-6">{p.name}</h3>
                   <p className="text-sm font-light leading-relaxed text-text-muted max-w-[380px] mb-8">{p.description}</p>
                   <Link href={`/proyectos/${p.slug}`} className="text-[0.7rem] font-normal tracking-[0.15em] uppercase text-accent no-underline border-b border-accent pb-1 self-start transition-opacity duration-300 hover:opacity-70">
-                    Ver proyecto →
+                    Ver producto →
                   </Link>
                 </div>
                 <div className="overflow-hidden h-[220px] md:h-auto order-0 md:order-2 relative">
@@ -96,7 +96,7 @@ export default function FeaturedProjects({ projects }: FeaturedProjectsProps) {
                   <h3 className="font-serif text-[clamp(2.2rem,4vw,4.5rem)] font-light text-text leading-[0.95] mb-6">{p.name}</h3>
                   <p className="text-sm font-light leading-relaxed text-text-muted max-w-[380px] mb-8">{p.description}</p>
                   <Link href={`/proyectos/${p.slug}`} className="text-[0.7rem] font-normal tracking-[0.15em] uppercase text-accent no-underline border-b border-accent pb-1 self-start transition-opacity duration-300 hover:opacity-70">
-                    Ver proyecto →
+                    Ver producto →
                   </Link>
                 </div>
               </>

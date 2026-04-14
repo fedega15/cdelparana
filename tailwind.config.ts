@@ -8,12 +8,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: { DEFAULT: '#F5F1EB', alt: '#EDE8DF' },
-        text: { DEFAULT: '#2C2820', muted: '#8A8378' },
-        accent: { DEFAULT: '#D4A76A', dark: '#B8904F' },
-        warm: '#D4A76A',
-        border: '#D6D0C4',
-        white: '#FEFCF6',
+        bg: { DEFAULT: '#F2F6F5', alt: '#E6EDEB' },
+        text: { DEFAULT: '#1A2A2A', muted: '#5E7272' },
+        accent: { DEFAULT: '#4ECDC4', dark: '#3AA89F' },
+        warm: '#4ECDC4',
+        border: '#C0D0CD',
+        white: '#FAFCFB',
       },
       fontFamily: {
         serif: ['var(--font-cormorant)', 'serif'],
